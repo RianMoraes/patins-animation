@@ -135,6 +135,10 @@ section.hero {
             animation: slideIn 2.2s 800ms ease both;
         }
     }
+    animation: name duration timing-function delay iteration-count direction fill-mode;
+    .faixa {
+        
+    }
 }
 
 @keyframes slideIn {
